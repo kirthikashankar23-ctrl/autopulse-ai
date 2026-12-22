@@ -1,0 +1,50 @@
+:root {
+  --primary: #2563eb;
+  --bg-light: #f4f7fb;
+  --card-bg: #ffffff;
+  --text-main: #0f172a;
+}
+
+body {
+  background-color: var(--bg-light);
+  color: var(--text-main);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+.navbar-brand span {
+  color: var(--primary);
+}
+
+.card-modern {
+  background: var(--card-bg);
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+}
+
+.step-item {
+  padding: 12px 16px;
+  border-radius: 10px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  font-size: 0.9rem;
+}
+
+.step-item.active {
+  background: #eff6ff;
+  border-color: var(--primary);
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.step-item.done {
+  background: #ecfdf5;
+  border-color: #10b981;
+  color: #047857;
+}
+
+#serviceMap, #liveMap {
+  height: 300px;
+  width: 100%;
+  border-radius: 12px;
+}

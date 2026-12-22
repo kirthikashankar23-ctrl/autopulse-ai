@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+venv/
+.env
+static/uploads/
+*.zip
+.DS_Store
+.netlify/
